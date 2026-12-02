@@ -4,4 +4,4 @@ flutter_launcher_icons:
   web:
     generate: true
     image_path: "assets/images/logo.png" # 1024x1024 PNG recommended
-    theme_color: "#0175C2" 
+    theme_color: "#C4924A" 

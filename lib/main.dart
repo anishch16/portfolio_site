@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:portfolio_site/theme/app_theme.dart';
-
-import 'pages/landing_page.dart';
+import 'package:portfolio_site/core/theme/app_theme.dart';
+import 'package:portfolio_site/pages/home_shell.dart';
 
 void main() {
+  WidgetsFlutterBinding.ensureInitialized();
   runApp(const MyApp());
 }
 
 class MyApp extends StatefulWidget {
   const MyApp({super.key});
+
   @override
   State<MyApp> createState() => _MyAppState();
 }
@@ -17,31 +17,25 @@ class MyApp extends StatefulWidget {
 class _MyAppState extends State<MyApp> {
   ThemeMode _themeMode = ThemeMode.dark;
 
-  void toggleThemeMode() {
+  void _toggleTheme() {
     setState(() {
       _themeMode =
-          _themeMode == ThemeMode.light ? ThemeMode.dark : ThemeMode.light;
+          _themeMode == ThemeMode.dark ? ThemeMode.light : ThemeMode.dark;
     });
   }
 
   @override
   Widget build(BuildContext context) {
-    return ScreenUtilInit(
-      designSize: const Size(1280, 800),
-      minTextAdapt: true,
-      splitScreenMode: true,
-      builder: (_, child) {
-        return MaterialApp(
-          debugShowCheckedModeBanner: false,
-          themeMode: _themeMode,
-          theme: buildLightTheme(),
-          darkTheme: buildDarkTheme(),
-          home: LandingPage(
-            themeMode: _themeMode,
-            onToggleTheme: toggleThemeMode,
-          ),
-        );
-      },
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      title: 'Anish Chaulagain',
+      themeMode: _themeMode,
+      theme: buildLightTheme(),
+      darkTheme: buildDarkTheme(),
+      home: HomeShell(
+        themeMode: _themeMode,
+        onToggleTheme: _toggleTheme,
+      ),
     );
   }
 }

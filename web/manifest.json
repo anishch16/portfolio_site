@@ -1,12 +1,12 @@
 {
-    "name": "portfolio_site",
-    "short_name": "portfolio_site",
+    "name": "Anish Chaulagain",
+    "short_name": "Anish",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
+    "background_color": "#12181F",
+    "theme_color": "#C4924A",
+    "description": "Flutter Developer & Mobile App Engineer portfolio.",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {

@@ -1,38 +1,121 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
   <base href="$FLUTTER_BASE_HREF">
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Anish Chaulagain — Flutter Developer & Mobile App Engineer in Kathmandu. Production apps across social, media, healthcare, fintech, and transport.">
+  <meta name="author" content="Anish Chaulagain">
+  <meta name="keywords" content="Anish Chaulagain, Flutter Developer, Mobile App Engineer, Dart, Kathmandu, Nepal, Clean Architecture, Firebase">
+  <meta name="theme-color" content="#12181F">
+  <meta name="robots" content="index, follow">
 
-  <!-- iOS meta tags & icons -->
+  <meta property="og:title" content="Anish Chaulagain — Flutter Developer">
+  <meta property="og:description" content="I design and ship production Flutter apps — clean architecture, offline-first systems, and polished mobile UX.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Anish Chaulagain — Flutter Developer">
+  <meta name="twitter:description" content="Production Flutter apps — clean architecture, offline-first systems, and polished mobile UX.">
+
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="portfolio_site">
+  <meta name="apple-mobile-web-app-title" content="Anish Chaulagain">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
 
-  <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
 
-  <title>portfolio_site</title>
+  <title>Anish Chaulagain — Flutter Developer | Mobile App Engineer</title>
   <link rel="manifest" href="manifest.json">
+
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      background: #12181F;
+      color: #E8EEF4;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    .seo {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px;
+      line-height: 1.55;
+    }
+    .seo h1 { font-size: 2rem; margin: 0 0 0.5rem; }
+    .seo h2 { font-size: 1.25rem; margin: 2rem 0 0.75rem; }
+    .seo p, .seo li { color: #A8B4C0; }
+    .seo a { color: #4DB6AC; }
+    .seo ul { padding-left: 1.2rem; }
+  </style>
 </head>
 <body>
+  <!-- Crawlable content for search engines (Flutter paints over this after load). -->
+  <main class="seo" id="seo-content">
+    <h1>Anish Chaulagain</h1>
+    <p><strong>Flutter Developer | Mobile App Engineer</strong> · Kathmandu, Nepal</p>
+    <p>
+      I design and ship production Flutter systems — clean architecture,
+      offline-first resilience, and interfaces that feel inevitable in someone’s pocket.
+    </p>
+    <p>
+      Results-driven Flutter Developer with 3+ years building, testing, and shipping
+      production-grade iOS and Android apps. Proficient in Dart, Bloc/Cubit, Riverpod,
+      and GetX with deep expertise in Clean Architecture and test-driven development.
+      Proven track record integrating Firebase, REST APIs, payment gateways, and
+      offline-first architectures across media, healthcare, fintech, and transport.
+    </p>
+
+    <h2>Experience &amp; selected work</h2>
+    <h3>Ankaek Pvt. Ltd. — Flutter Developer (04/2024 – Present)</h3>
+    <p>
+      Shipped production Flutter apps across social, identity, and parking products —
+      from feed modules and push notifications to encrypted multi-persona profiles
+      and payment integrations.
+    </p>
+    <ul>
+      <li>a-OK — Social gratitude app with Cubit feed, media, and FCM</li>
+      <li>Connect Persona — Multi-identity profile app with encrypted storage</li>
+      <li>Lahv+ Parking — Smart parking with Khalti payments and Bluetooth printing</li>
+    </ul>
+
+    <h3>Ayata Inc. — Flutter Developer (01/2023 – 04/2024)</h3>
+    <p>
+      Built and maintained high-traffic consumer and field-worker apps spanning
+      media streaming, offline healthcare data collection, and nationwide bus ticketing.
+    </p>
+    <ul>
+      <li>myDishHome — Self-service media app with 1M+ Play Store downloads</li>
+      <li>AshaConnect — Offline-first health data collection for rural workers</li>
+      <li>Kilindar Merchant — Public transport ticketing companion for operators</li>
+    </ul>
+
+    <h2>Education</h2>
+    <p>
+      Bachelor of Science in Computer Science and Information Technology (BSc. CSIT) —
+      Tribhuvan University, Madan Bhandari Memorial College (April 2021 – September 2025)
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Email: <a href="mailto:chaulagainanish16@gmail.com">chaulagainanish16@gmail.com</a><br>
+      Phone: <a href="tel:+9779865499496">+977-9865499496</a><br>
+      <a href="https://github.com/anishchaulagain16">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/anish-c-a9a202218">LinkedIn</a> ·
+      <a href="https://drive.google.com/file/d/12BLYLP1xbXXPS4AEN_UZOm4kR242s3KB/view?usp=sharing">Resume</a>
+    </p>
+  </main>
+
+  <script>
+    // Hide SEO block once Flutter boots so it does not flash under the canvas.
+    window.addEventListener('flutter-first-frame', function () {
+      var el = document.getElementById('seo-content');
+      if (el) el.style.display = 'none';
+    });
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
